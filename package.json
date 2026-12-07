@@ -4,6 +4,14 @@
   "description": "Reusable scroll-driven React animations",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mahesh-desai-10/horizontal-motion.git"
+  },
+  "homepage": "https://github.com/mahesh-desai-10/horizontal-motion#readme",
+  "bugs": {
+    "url": "https://github.com/mahesh-desai-10/horizontal-motion/issues"
+  },
   "files": [
     "dist"
   ],
